@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Archivos generados
+*.docx
+*.log
+
+# Entorno
+.env
+.env.local
+.env*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests coverage
+coverage/
+
+# ZIP de distribución
+*.zip

@@ -1,0 +1,38 @@
+{
+  "name": "corporate-doc-skill",
+  "version": "1.0.0",
+  "description": "Skill reutilizable para generar documentos Word corporativos con estilo profesional",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint src/**/*.js",
+    "example": "node examples/usage.js",
+    "prepublishOnly": "npm test && npm run lint"
+  },
+  "keywords": [
+    "docx",
+    "document",
+    "generator",
+    "corporate",
+    "word",
+    "skill"
+  ],
+  "author": "Angel Tateyama",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TU_USUARIO/corporate-doc-skill.git"
+  },
+  "dependencies": {
+    "docx": "^8.5.0",
+    "joi": "^17.11.0",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.56.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
